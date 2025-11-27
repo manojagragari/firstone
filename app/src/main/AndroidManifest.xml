@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="manoj&apos;s calculator"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Firstone">
+        <activity
+            android:name=".ca1"
+            android:exported="true" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".modifiers"
+            android:exported="true"
+            android:label="@string/title_activity_modifiers"
+            android:theme="@style/Theme.Firstone"></activity>
+        <activity
+            android:name=".checkbox"
+            android:exported="true">
+
+        </activity>
+        <activity
+            android:name=".radio_button"
+            android:exported="true" />
+        <activity
+            android:name=".constrain_layout"
+            android:exported="false" />
+        <activity
+            android:name=".image_view"
+            android:exported="true" />
+        <activity
+            android:name=".relativelayout"
+            android:exported="false" />
+        <activity
+            android:name=".linearlayout4"
+            android:exported="false" />
+        <activity
+            android:name=".linearlayout3"
+            android:exported="false" />
+        <activity
+            android:name=".linearlayout2"
+            android:exported="true"></activity>
+        <activity
+            android:name=".linearlayout"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            tools:ignore="MissingClass" />
+    </application>
+
+</manifest>
